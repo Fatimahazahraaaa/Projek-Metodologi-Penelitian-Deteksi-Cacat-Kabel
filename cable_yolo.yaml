@@ -1,0 +1,14 @@
+path: ./cable_yolo
+
+train: images/train
+val: images/val
+
+nc: 7
+names:
+  - bent_wire
+  - combined
+  - cut_inner_insulation
+  - cut_outer_insulation
+  - missing_cable
+  - missing_wire
+  - poke_insulation
